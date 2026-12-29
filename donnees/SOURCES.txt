@@ -1,0 +1,16 @@
+DONNÉES DU PROJET LIDAR FERROVIAIRE
+
+semanticrail3d/  (cloud150.laz, cloud280.laz, cloud350.laz)
+  Source  : SemanticRail3D, https://zenodo.org/records/11143767
+  Licence : CC BY 4.0
+  Contenu : nuages annotés d'environ 200 m de voie. Codes constatés dans les fichiers :
+            0 non classé, 1 rail, 2 caténaire, 3 fil de contact, 4 pendules,
+            5 autres câbles, 6 mâts, 7 panneaux, 8 feux, 9 repères,
+            10 panneaux sur mâts, 11 éclairages
+            (le document officiel numérote de 1 à 12, les fichiers de 0 à 11)
+
+sncf/  (railway_000040.laz)
+  Source  : SNCF Réseau, « Nuage de points 3D des infrastructures ferroviaires »
+            https://ressources.data.sncf.com/explore/dataset/nuage-points-3d/
+  Licence : ODbL
+  Contenu : pas de classe rail, câble ou mât. Coordonnées RGF93-CC44 / NGF-IGN69.

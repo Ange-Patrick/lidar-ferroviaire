@@ -1,0 +1,10 @@
+# Données : à télécharger (voir README), sauf un nuage d'exemple
+donnees/*
+!donnees/SOURCES.txt
+!donnees/semanticrail3d/
+donnees/semanticrail3d/*
+!donnees/semanticrail3d/cloud150.laz
+
+# Python et Jupyter
+.ipynb_checkpoints/
+__pycache__/
