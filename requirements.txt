@@ -4,3 +4,5 @@ laspy
 lazrs
 pdal
 jupyterlab
+scikit-learn
+lightgbm

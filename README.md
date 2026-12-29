@@ -39,7 +39,7 @@ La signification des classes est décrite dans `donnees/SOURCES.txt`.
 Avec conda, recommandé car PDAL s'installe plus facilement ainsi :
 
 ```
-conda create -n lidar -c conda-forge python=3.12 numpy scipy laspy lazrs-python python-pdal jupyterlab
+conda create -n lidar -c conda-forge python=3.12 numpy scipy laspy lazrs-python python-pdal scikit-learn lightgbm jupyterlab
 conda activate lidar
 jupyter lab
 ```
