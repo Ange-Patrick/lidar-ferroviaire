@@ -1,6 +1,6 @@
 DONNÉES DU PROJET LIDAR FERROVIAIRE
 
-semanticrail3d/  (cloud150.laz, cloud280.laz, cloud350.laz)
+semanticrail3d/  (cloud041, 101, 150, 200, 280 et 350, au format .laz)
   Source  : SemanticRail3D, https://zenodo.org/records/11143767
   Licence : CC BY 4.0
   Contenu : nuages annotés d'environ 200 m de voie. Codes constatés dans les fichiers :

@@ -6,13 +6,13 @@ Détecter automatiquement les rails, les câbles et les mâts dans des scans LiD
 
 *Nuage `cloud150` de SemanticRail3D, coloré par classe : rails en bleu-vert, câbles en vert, mâts en jaune, repères en rouge, points non classés en bleu. Visualisation réalisée avec [CloudCompare](https://www.cloudcompare.org/), un logiciel libre dédié aux nuages de points.*
 
-**État : projet en cours.** La préparation des données et le calcul des descripteurs sont faits. L'entraînement du modèle est la prochaine étape.
+**État : projet en cours.** Un premier modèle est entraîné et validé. Le test final et l'application aux données SNCF Réseau restent à faire.
 
 ## Démarche
 
 1. **Préparation** (`01_data_preprocessing.ipynb`) : lecture des fichiers LAZ, suppression des points isolés avec PDAL, puis réduction à un point par voxel de 10 cm.
-2. **Descripteurs géométriques** (`02_descripteur_modelisation.ipynb`) : pour chaque point, analyse en composantes principales des voisins dans un rayon de 50 cm. On en tire la linéarité, la planéité, la sphéricité, la verticalité et le nombre de voisins.
-3. **Modélisation** (à venir) : entraînement sur deux nuages, test sur un troisième jamais vu, évaluation par l'IoU de chaque classe.
+2. **Descripteurs géométriques** (`02_descripteur_modelisation.ipynb`) : pour chaque point, analyse en composantes principales des voisins dans un rayon de 50 cm. On en tire la linéarité, la planéité, la sphéricité, la verticalité et le nombre de voisins, puis on ajoute la hauteur au-dessus du sol.
+3. **Modélisation** (`03_modelisation.ipynb`) : LightGBM entraîné sur quatre nuages et validé sur un cinquième. Trois approches sont comparées avec l'IoU de chaque classe.
 4. **Application** (à venir) : test qualitatif sur un nuage de SNCF Réseau.
 
 ## Données
@@ -28,7 +28,7 @@ Fichiers utilisés, à placer ainsi :
 
 ```
 donnees/
-  semanticrail3d/   cloud150.laz, cloud280.laz, cloud350.laz
+  semanticrail3d/   cloud041.laz, cloud101.laz, cloud150.laz, cloud200.laz, cloud280.laz, cloud350.laz
   sncf/             railway_000040.laz
 ```
 
